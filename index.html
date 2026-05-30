@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="img/logo.jpg">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <title>Sharpdiy</title>
+</head>
+<body>
+    <header>
+        <nav>
+
+            <div class="logo">
+                <h1><a href="https://www.youtube.com/@sharpdiy7515">Sharpdiy</a></h1>
+            </div>
+            
+            <div class="navLinks">    
+                
+                <div class="dropdown">
+                    <h3><a href="#">Home</a></h3>
+                </div>
+                
+                <div class="dropdown">
+                    <h3>About</h3>
+                    <div class="dropdown-content">
+                        <h4><a href="#">Our Team</a></h4>
+                        <h4><a href="#">Our Mission</a></h4>
+                    </div>
+                </div>
+                
+                <div class="dropdown">
+                    <h3>Freelancing</h3>
+                    <div class="dropdown-content">
+                        <h4><a href="#">Pricing</a></h4>
+                        <h4><a href="#">Our Works</a></h4>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <h3>Advertisemet</h3>
+                    <div class="dropdown-content">
+                        <h4><a href="#">Pricing</a></h4>
+                        <h4><a href="#">Our Algorithm</a></h4>
+                    </div>
+                </div>
+
+                <h3>login/signup</h3>
+            </div>
+            <h3 class="mobileMenu"><button>☰</button></h3>
+
+        </nav>
+    </header>
+
+                    <!-- Main Content -->
+    <main>
+        <img src="img/banner.jpg" alt="channel banner" width="100%">
+        
+        <h2>Checkout some popular videos of our channel</h2>
+        <div class="gallery">
+            <img src="img/tb1.jpg" alt="tumbnail">
+            <img src="img/tb2.jpg" alt="tumbnail">
+            <img src="img/tb3.jpg" alt="tumbnail">
+            <img src="img/tb4.jpg" alt="tumbnail">
+            <img src="img/tb5.webp" alt="tumbnail">
+        </div>
+    </main>
+
+    <script>
+        const menubtn = document.querySelector(".mobileMenu");
+        const navLinks = document.querySelector(".navLinks");
+        menubtn.addEventListener ("click", ()=>{
+            navLinks.classList.toggle("show");
+        });
+    </script>
+</body>
+</html>

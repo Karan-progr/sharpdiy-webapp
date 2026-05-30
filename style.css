@@ -1,0 +1,115 @@
+body {
+    color: white;
+    background-color: black;
+    font-family: monospace;
+}
+
+/* nav bar */
+
+.mobileMenu {
+    display: none;
+}
+
+nav {
+    display: flex;
+    position: sticky;
+    top: 0px;
+}
+
+.navLinks {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5%;
+}
+nav .logo{
+    margin-right: auto;
+}
+
+.dropdown a{
+    text-decoration: none;
+    color: white;
+}
+
+nav .navLinks:hover{
+    cursor: pointer;
+}
+nav h1 a {
+    text-decoration: none;
+    color: rgb(255, 109, 12);
+}
+.dropdown-content{
+    display: none;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+    flex-direction: column;
+    min-width: 100px;
+    position: fixed;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+.dropdown:hover .dropdown-content h4 {
+    margin: 5px;
+    padding: 10px;
+}
+
+.dropdown-content a:hover {
+    text-decoration: none;
+    color: rgb(255, 145, 145);
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.gallery img {
+    margin: 20px;
+    transition: 0.3s ease;
+}
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* Intro Section */
+main img {
+    border-radius: 10px;
+}
+
+
+/* Logic for mobile phone */
+@media (max-width: 760px){
+    .navLinks {
+        display: none;
+    }
+
+    .navLinks.show {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        right: 10%;
+        top: 5%;
+        background-color: black;
+        padding: 20px;
+        border: 2px;
+        border-style: solid;
+        color: rgb(241, 241, 241);
+        border-radius: 5px;
+    }
+    .navLinks.show h3:hover {
+        color: white;
+    }
+
+    .mobileMenu{
+        display: block;
+        margin-right: 2%;
+    }
+
+    .mobileMenu button {
+        background-color: transparent;
+        border: none;
+        color: white;
+    }
+}
