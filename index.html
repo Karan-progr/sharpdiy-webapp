@@ -64,13 +64,69 @@
             <img src="img/tb4.jpg" alt="tumbnail">
             <img src="img/tb5.webp" alt="tumbnail">
         </div>
+
+        <div class="channel-prouds">
+            <div class="logo-container" >
+                <img class="fadeIn" src="img/logo.jpg" alt="ChannelLogo">
+            </div>
+
+            <div class="analytics fadeIn">
+                <h2>70,777 views</h2>
+                <h2>500  Subcribers</h2>
+                <h2>111 Videos</h2>
+            </div>
+
+            <div class="most-viewed fadeIn">
+                <h2><span>Checkout</span> <span>the most viewed video</span> <span> of our channel</span></h2>
+                <figcaption>
+                    <h2>How to make soap-bubble solution</h2>
+                    <img src="img/soap-bubble.avif" alt="video thumbnail" type="image/avif">
+                </figcaption>
+            </div>
+
+            <div class="video-gallery">
+
+                <h2>Some recommeded videos...</h2>
+                
+                <iframe width="320" height="180" src="https://www.youtube.com/embed/DtK8pR8oCyk?si=IUvgCusj_5oFP1OV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <iframe width="320" height="180" src="https://www.youtube.com/embed/swZfCNCoeQM?si=jjopDS2PYj8g17gU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <iframe width="320" height="180" src="https://www.youtube.com/embed/WMl6uqBzc14?si=VOnvsWOVPXsD8CQ2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <iframe width="320" height="180" src="https://www.youtube.com/embed/KMZ5BMO_yHc?si=msr3ns22_ViSPdV5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            </div>
+
+        </div>
     </main>
+
+            <hr>
+    <footer class="footer">
+        <h3>&copy;Sharpdiy 2026 All rights reserverd</h3>
+        <address class="address">
+            1/425A, Kuchikadu, MelaAuthoor, Tuticorin dist, Tamilnadu, India 628-151
+        </address>
+    </footer>
 
     <script>
         const menubtn = document.querySelector(".mobileMenu");
         const navLinks = document.querySelector(".navLinks");
         menubtn.addEventListener ("click", ()=>{
             navLinks.classList.toggle("show");
+        });
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    console.log (entry);
+                    entry.target.classList.add("show");
+                }
+            })
+        });
+
+        document.querySelectorAll(".fadeIn").forEach(el => {
+            observer.observe(el);
         });
     </script>
 </body>
